@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20T19:08:51+02:00",
+ "updated": "2026-12-20T23:24:25+02:00",
  "source": "Veranstaltungskalender der Stadt Karlsruhe (CC0)",
  "sourceUrl": "https://kalender.karlsruhe.de/db/termine/rss",
- "count": 250,
+ "count": 253,
  "events": [
   {
    "id": "ka-578562",
@@ -4503,6 +4503,60 @@
    "lat": 49.015076,
    "lng": 8.393013,
    "geoExact": true
+  },
+  {
+   "id": "ka-587440",
+   "source": "Stadt Karlsruhe",
+   "title": "En Suite - Allein mit Audrey Hepburn",
+   "description": "Audrey Hepburn - 100. Jubiläumsveranstaltung",
+   "date": "2027-01-03",
+   "time": "18:30",
+   "timeLabel": "18.30 Uhr",
+   "venue": "Das Sandkorn Theater & Mehr",
+   "city": "Karlsruhe",
+   "country": "Deutschland",
+   "category": "Kultur",
+   "price": null,
+   "url": "https://kalender.karlsruhe.de/db/termine/theater/en_suite_allein_mit_audrey_hepburn",
+   "lat": 49.0069,
+   "lng": 8.4037,
+   "geoExact": false
+  },
+  {
+   "id": "ka-585719",
+   "source": "Stadt Karlsruhe",
+   "title": "Das Prinzip Hoffnung",
+   "description": "Musiktheater nach Ernst Bloch",
+   "date": "2027-01-03",
+   "time": "18:30",
+   "timeLabel": "18.30 Uhr",
+   "venue": "Badisches Staatstheater, Kleines Haus",
+   "city": "Karlsruhe",
+   "country": "Deutschland",
+   "category": "Kultur",
+   "price": null,
+   "url": "https://kalender.karlsruhe.de/db/termine/theater/das_prinzip_hoffnung-3",
+   "lat": 49.0069,
+   "lng": 8.4037,
+   "geoExact": false
+  },
+  {
+   "id": "ka-588640",
+   "source": "Stadt Karlsruhe",
+   "title": "Queen Heaven - das Original!",
+   "description": "Bereit zum Start in ein grenzenloses Klanguniversum? - We will rock you!",
+   "date": "2027-01-03",
+   "time": "19:00",
+   "timeLabel": "19 Uhr",
+   "venue": "",
+   "city": "Karlsruhe",
+   "country": "Deutschland",
+   "category": "Konzert",
+   "price": null,
+   "url": "https://kalender.karlsruhe.de/db/termine/musik/queen_heaven_das_original-27",
+   "lat": 49.0069,
+   "lng": 8.4037,
+   "geoExact": false
   }
  ]
 }
