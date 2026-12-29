@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29T03:43:11+02:00",
+ "updated": "2026-12-29T16:52:30+02:00",
  "source": "Veranstaltungskalender der Stadt Karlsruhe (CC0)",
  "sourceUrl": "https://kalender.karlsruhe.de/db/termine/rss",
- "count": 236,
+ "count": 240,
  "events": [
   {
    "id": "ka-581098",
@@ -2617,7 +2617,7 @@
   {
    "id": "ka-587917",
    "source": "Stadt Karlsruhe",
-   "title": "Trickfilm-Workshop",
+   "title": "Trickfilm-Workshop - AUSGEBUCHT",
    "description": "Für Kinder ab 8 Jahren | kostenfrei, mit Anmeldung",
    "date": "2027-01-07",
    "time": "10:00",
@@ -2627,7 +2627,7 @@
    "country": "Deutschland",
    "category": "Familie",
    "price": 0,
-   "url": "https://kalender.karlsruhe.de/db/termine/literatur/trickfilm_workshop-3",
+   "url": "https://kalender.karlsruhe.de/db/termine/literatur/trickfilm_workshop_ausgebucht",
    "lat": 49.0069,
    "lng": 8.4037,
    "geoExact": false
@@ -4251,6 +4251,78 @@
    "lat": 49.0069,
    "lng": 8.4037,
    "geoExact": false
+  },
+  {
+   "id": "ka-584081",
+   "source": "Stadt Karlsruhe",
+   "title": "Leggiamo i giornali",
+   "description": "Zeitungslektüre",
+   "date": "2027-01-12",
+   "time": "10:00",
+   "timeLabel": "10  bis  12 Uhr",
+   "venue": "Centro = Schul- und Kulturzentrum der Deutsch-Italienischen Gesellschaft e.V. Karlsruhe",
+   "city": "Karlsruhe",
+   "country": "Deutschland",
+   "category": "Stadtfest",
+   "price": null,
+   "url": "https://kalender.karlsruhe.de/db/termine/stadtleben/leggiamo_i_giornali-23",
+   "lat": 49.0069,
+   "lng": 8.4037,
+   "geoExact": false
+  },
+  {
+   "id": "ka-585740",
+   "source": "Stadt Karlsruhe",
+   "title": "Nils Karlsson Däumling",
+   "description": "von Astrid Lindgren",
+   "date": "2027-01-12",
+   "time": "10:30",
+   "timeLabel": "10.30 Uhr",
+   "venue": "Badisches Staatstheater, INSEL",
+   "city": "Karlsruhe",
+   "country": "Deutschland",
+   "category": "Kultur",
+   "price": null,
+   "url": "https://kalender.karlsruhe.de/db/termine/theater/nils_karlsson_daumling-2",
+   "lat": 49.0069,
+   "lng": 8.4037,
+   "geoExact": false
+  },
+  {
+   "id": "ka-588707",
+   "source": "Stadt Karlsruhe",
+   "title": "Experimente (5–7 Jahre): Temperatur",
+   "description": "Naturwissenschaftliche Experimente für 5- bis 7-Jährige",
+   "date": "2027-01-12",
+   "time": "14:30",
+   "timeLabel": "14.30  bis  15.15 Uhr",
+   "venue": "Staatliches Museum für Naturkunde Karlsruhe",
+   "city": "Karlsruhe",
+   "country": "Deutschland",
+   "category": "Kultur",
+   "price": null,
+   "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/experimente_57_jahre_temperatur",
+   "lat": 49.006985,
+   "lng": 8.400144,
+   "geoExact": true
+  },
+  {
+   "id": "ka-588708",
+   "source": "Stadt Karlsruhe",
+   "title": "Experimente (5–7 Jahre): Temperatur",
+   "description": "Naturwissenschaftliche Experimente für 5- bis 7-Jährige",
+   "date": "2027-01-12",
+   "time": "15:30",
+   "timeLabel": "15.30  bis  16.15 Uhr",
+   "venue": "Staatliches Museum für Naturkunde Karlsruhe",
+   "city": "Karlsruhe",
+   "country": "Deutschland",
+   "category": "Kultur",
+   "price": null,
+   "url": "https://kalender.karlsruhe.de/db/termine/ausstellungen/experimente_57_jahre_temperatur-1",
+   "lat": 49.006985,
+   "lng": 8.400144,
+   "geoExact": true
   }
  ]
 }
